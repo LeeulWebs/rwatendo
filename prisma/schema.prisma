@@ -1,0 +1,55 @@
+// Prisma schema for Rwatendo Works and Services Ltd
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Service {
+  id          String   @id @default(cuid())
+  slug        String   @unique
+  name        String
+  tagline     String
+  description String
+  icon        String
+  image       String
+  features    String
+  featured    Boolean  @default(false)
+  order       Int      @default(0)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+model CompanyInfo {
+  id           String   @id @default(cuid())
+  name         String
+  legalName    String
+  tagline      String
+  about        String
+  mission      String
+  vision       String
+  phones       String
+  email        String
+  address      String
+  poBox        String
+  location     String
+  country      String
+  tiktok       String
+  established  String
+  createdAt    DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+model TrustBadge {
+  id          String   @id @default(cuid())
+  title       String
+  description String
+  icon        String
+  order       Int      @default(0)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
