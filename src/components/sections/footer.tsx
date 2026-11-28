@@ -1,8 +1,8 @@
 "use client";
 
-import Image from "next/image";
 import { Phone, Mail, MapPin, MessageCircle, ArrowUp } from "lucide-react";
 import { useCompany } from "@/hooks/use-site-data";
+import { Logo } from "@/components/logo";
 
 const SERVICE_LINKS = [
   "Tiles Installation",
@@ -37,13 +37,8 @@ export function Footer() {
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
           {/* Brand */}
           <div className="lg:col-span-1">
-            <div className="bg-white rounded-lg p-2 inline-block mb-4">
-              <Image
-                src="/images/logo.png"
-                alt="Rwatendo Works and Services Ltd"
-                width={160}
-                height={43}
-              />
+            <div className="mb-4">
+              <Logo height={44} variant="dark" />
             </div>
             <p className="text-white/70 text-sm leading-relaxed">
               {company?.tagline ?? "Building a Brighter Tomorrow."}

@@ -33,8 +33,8 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Rwatendo Works and Services Ltd" }],
   icons: {
-    icon: "/images/logo.png",
-    apple: "/images/logo.png",
+    icon: "/images/logo.svg",
+    apple: "/images/logo.svg",
   },
   openGraph: {
     title: "Rwatendo Works and Services Ltd",

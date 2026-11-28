@@ -1,11 +1,11 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Image from "next/image";
 import { Menu, Phone, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { useCompany } from "@/hooks/use-site-data";
+import { Logo } from "@/components/logo";
 import { cn } from "@/lib/utils";
 
 const NAV_LINKS = [
@@ -43,15 +43,8 @@ export function Header() {
       <div className="container mx-auto max-w-7xl px-4 sm:px-6">
         <div className="flex items-center justify-between gap-4">
           {/* Logo */}
-          <a href="#home" className="flex items-center shrink-0">
-            <Image
-              src="/images/logo.png"
-              alt="Rwatendo Works and Services Ltd logo"
-              width={170}
-              height={46}
-              priority
-              className="transition-all"
-            />
+          <a href="#home" className="flex items-center shrink-0" aria-label="Rwatendo home">
+            <Logo height={scrolled ? 40 : 44} className="transition-all" />
           </a>
 
           {/* Desktop nav */}
@@ -102,12 +95,7 @@ export function Header() {
               className="w-[300px] sm:w-[360px] bg-white p-0"
             >
               <div className="flex items-center justify-between p-4 border-b border-navy/10">
-                <Image
-                  src="/images/logo.png"
-                  alt="Rwatendo logo"
-                  width={140}
-                  height={38}
-                />
+                <Logo height={36} />
                 <Button
                   variant="ghost"
                   size="icon"
